@@ -1,7 +1,6 @@
 ## Hi, I'm Dhannyell Lukas 
 
  - Computer Engineering Graduated at [UFC](https://www.ufc.br/)
- - Developer at **Kanastra**.
 
 <div style="display: flex; flex-direction: row;">
  <img src="https://github-readme-streak-stats.herokuapp.com?user=dhannyell&theme=darcula&hide_border=true" alt="GitHub Streak Graph"/>
